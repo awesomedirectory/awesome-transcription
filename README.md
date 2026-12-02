@@ -62,6 +62,7 @@ Whisper changed what transcription costs and what it can do. This list covers th
 * [Fathom](https://fathom.video) - Meeting recorder with free transcription and automatic summaries.
 * [Fireflies.ai](https://fireflies.ai) - Meeting notetaker that joins calls, transcribes, and searches across past meetings.
 * [Granola](https://www.granola.ai) - Mac notepad that enhances your own typed notes with meeting audio.
+* [Meetful](https://meetful.com) - Browser video rooms with per-speaker transcript tracks, Zoom/Google Meet/Teams AI notetaker, shared workspaces, and Streamable HTTP MCP.
 * [Otter.ai](https://otter.ai) - Long-established meeting transcription with live captions and shared notes.
 
 ## Subtitling & Video Editing
