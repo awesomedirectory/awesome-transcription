@@ -63,6 +63,7 @@ Whisper changed what transcription costs and what it can do. This list covers th
 * [Fireflies.ai](https://fireflies.ai) - Meeting notetaker that joins calls, transcribes, and searches across past meetings.
 * [Granola](https://www.granola.ai) - Mac notepad that enhances your own typed notes with meeting audio.
 * [Otter.ai](https://otter.ai) - Long-established meeting transcription with live captions and shared notes.
+* [ReMynd](https://remyndai.com) - macOS desktop app that gives your computer local photographic memory for you and your AI agents, with local transcription and MCP support.
 
 ## Subtitling & Video Editing
 *Where the transcript is the edit surface.*
