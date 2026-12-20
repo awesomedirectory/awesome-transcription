@@ -70,6 +70,7 @@ Whisper changed what transcription costs and what it can do. This list covers th
 * [Descript](https://www.descript.com) - Audio and video editor where cutting the transcript cuts the media.
 * [Kapwing](https://www.kapwing.com) - Browser video editor with automatic subtitling and translation.
 * [Subtitle Edit](https://www.nikse.dk/subtitleedit) - Free, open-source subtitle editor with waveform sync and format conversion.
+* [WordCut](https://github.com/zzgtylor/WordCut) - Browser editor that cuts audio and video from a transcript and retimes SRT and WebVTT captions.
 
 ## Benchmarks & Reading
 *How to tell whether any of this is actually accurate.*
