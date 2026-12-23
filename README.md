@@ -59,6 +59,7 @@ Whisper changed what transcription costs and what it can do. This list covers th
 ## Meeting Recorders & Notetakers
 *Transcription attached to calendars and calls.*
 
+* [Call.md](https://videodb.io/apps/call-md?utm_source=github.com/awesomedirectory/awesome-transcription&utm_medium=directory) - A meeting recorder that helps during the call. Ask Claude or ChatGPT about the live transcript and get coaching tips. No bot joins.
 * [Fathom](https://fathom.video) - Meeting recorder with free transcription and automatic summaries.
 * [Fireflies.ai](https://fireflies.ai) - Meeting notetaker that joins calls, transcribes, and searches across past meetings.
 * [Granola](https://www.granola.ai) - Mac notepad that enhances your own typed notes with meeting audio.
