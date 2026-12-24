@@ -31,6 +31,7 @@ Whisper changed what transcription costs and what it can do. This list covers th
 *Local-first transcription without uploading your audio anywhere.*
 
 * [Aiko](https://sindresorhus.com/aiko) - Free Mac and iOS transcription app running Whisper entirely on-device.
+* [DictaFlow](https://dictaflow.io) - Hold-to-talk dictation with optional offline transcription on supported devices.
 * [Hello Transcribe](https://www.hellotranscribe.com) - On-device transcription for iOS and macOS with no server round-trip.
 * [MacWhisper](https://goodsnooze.gumroad.com/l/macwhisper) - The most widely used Mac Whisper front-end, with batch processing, diarization, and subtitle export.
 * [Superwhisper](https://superwhisper.com) - Mac dictation and transcription app focused on voice-driven text input across applications.
