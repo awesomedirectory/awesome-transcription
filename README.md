@@ -32,6 +32,7 @@ Whisper changed what transcription costs and what it can do. This list covers th
 
 * [Aiko](https://sindresorhus.com/aiko) - Free Mac and iOS transcription app running Whisper entirely on-device.
 * [Hello Transcribe](https://www.hellotranscribe.com) - On-device transcription for iOS and macOS with no server round-trip.
+* [HearYou Voice](https://gethearyou.com) - Offline dictation app for Windows 10/11 that types spoken English or Hebrew at the cursor in any app.
 * [MacWhisper](https://goodsnooze.gumroad.com/l/macwhisper) - The most widely used Mac Whisper front-end, with batch processing, diarization, and subtitle export.
 * [Superwhisper](https://superwhisper.com) - Mac dictation and transcription app focused on voice-driven text input across applications.
 * [Vibe](https://thewh1teagle.github.io/vibe/) - Open-source cross-platform transcription app for macOS, Windows, and Linux.
